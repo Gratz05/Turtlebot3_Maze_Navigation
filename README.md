@@ -32,3 +32,6 @@ Make sure the following are installed in your ROS2 workspace:
 2.**Add launch file and world file of this repo in your workspace-turtlebot3_gazebo-launch & worlds**
 3. **Copy map files from repo**
 4. **launch your simulation** 
+
+
+5. **You can use python file(nav2_test.py) for autmation of turtle navigation using python (depends on you you can still navigate robot in Rviz2 by giving pose**
